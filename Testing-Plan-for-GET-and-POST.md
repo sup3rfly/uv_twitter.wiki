@@ -93,13 +93,13 @@ test lat and long parameters in post
 * **test_search_count**
  test the number of tweets to return per page
 
-* ** test_search_count_100**
+* **test_search_count_100**
  test if the number of tweets to return per page can work with 100 which is the maximum according to the API
 
-* ** test_search_count_over100**
+* **test_search_count_over100**
  test if the number of tweets to return per page don't work with 100 which is the maximum according to the API
 
-* ** test_search_count_0**
+* **test_search_count_0**
  test if can return 0 tweets when searching
 
 * **test_search_until**
