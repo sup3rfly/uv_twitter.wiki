@@ -32,8 +32,8 @@ There are several approaches to get a feel of what the POST and GET does
 * Run the test cases inside a [ubuntu](https://hub.docker.com/r/library/ubuntu/) based [docker](https://docs.docker.com) container and present the results in a comprehensible format
 * The POST and GET responses can be consulted using the [Twitter API Console Tool](https://dev.twitter.com/rest/tools/console) as reference for Test Case design.
 
-## Test eapproach
-Testing approach will be functional testing
+## Test approach
+Functional testing will be used for testing the endpoints. See the [Test Cases Section](Test Cases) to consult the POST and GET Test Cases
 
 ### Functional Testing
 #### POST Endpoint
@@ -45,6 +45,41 @@ GET search/tweets endpoint only requires **q** as mandatory parameter and _lang,
 # Requirements
 ## HW Requirements
 Any capable machine running a operating system with Python 2.7.x installed and an internet connection.
+
+# Test Cases
+## POST Test Cases
+POST endpoint receives **status** as a mandatory parameter so several tests need to be created to test this  functionality:
+* test_post
+Will test that a regular status can be posted.
+
+* test_post_over_140
+The **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can be posted with over 140 characters. An error should be returned in order that the test will pass.
+
+* test_post_0
+The **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can be posted with over 140 characters. An error should be returned in order that the test will pass.
+
+* test_post_special_characters
+TODO: Verify what types of characters Twitter can accept. Also create a new test with invalid special characters
+
+* test_post_invalid_characters
+TODO: Verify what types of characters Twitter can accept. Also create a new test with invalid special characters
+
+* test_post_reply
+Test in_reply_to_status_id parameter. 
+Note:: This parameter will be ignored unless the author of the tweet this parameter references is mentioned within the status text. Therefore, you must include @username, where username is the author of the referenced tweet, within the update.
+
+* test_post_reply_non_existent
+Test for a non existent in_reply_to_status_id. An error must be returned.
+
+* test_post_location
+Test lat and long parameters in post
+
+* test_post_reply_location
+Test in_reply_to_status_id and location parameters toghether. 
+
+## GET Test Cases
+
+
 
 # Testing tools
 For test automation, Python 2.7.x has been chose along with the following modules:
