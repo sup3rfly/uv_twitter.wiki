@@ -81,7 +81,7 @@ test lat and long parameters in post
  test in_reply_to_status_id and location parameters toghether. 
 
 ## GET Test Cases
-Below are the test cases that cover the GET endpoint which receives **q** as mandatory parameter together with the optional parameters
+Below are the test cases that cover the GET endpoint which receives **q** as mandatory parameter together with the optional parameters. The test cases were created based on the [GET API](https://dev.twitter.com/rest/reference/get/search/tweets).
 
 * **test_search_hashtag**
  test if tweets can be retrieved by searching a string
