@@ -1,4 +1,10 @@
 # Intro
+Twitter is an online social networking service that enables users to send and read short 140-character messages called "tweets". Registered users can read and post tweets, but those who are unregistered can only read them. 
+
+_src. [Wikipedia](https://en.wikipedia.org/wiki/Twitter)_
+
+The following document represents the Testing Plan for the POST and GET endpoints of Twitter that allows a user to post or retreive Twitter statuses as shown in the [Twitter API Console Tool](https://dev.twitter.com/rest/tools/console).
+
 
 ## Test Objectives
 The objective of the test plan is to verify the functionality of the POST and GET endpoints of Twitter. The plan aims to validate the POST and GET endpoints and some of their mandatory and optional parameters.
