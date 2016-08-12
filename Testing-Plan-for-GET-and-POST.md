@@ -6,15 +6,54 @@ The objective of the test plan is to verify the functionality of the POST and GE
 * Run regression tests (all test cases that are automated)
 
 # Scope
-Testing scope has been limited to testing the GET and POST of Twitter endpoints with some of their required and optional parameters.
+Testing scope has been limited to testing the GET and POST of Twitter endpoints with some of their required and optional parameters. The test cases will cover all the required parameters and then combinations of them with the optional ones, to validate various queries/posts that can make use of the Twitter API.
+
+
 ### POST parameters
-* Mandatory: _**status**_
-* Optional:  _**in_reply_to_status_id**, **lat**, **long**_
+#### **status**: _Required_
+    The text of your status update, typically up to 140 characters. URL encode as necessary. t.co link wrapping may affect character counts.
+
+    There are some special commands in this field to be aware of. For instance, preceding a message with “D ” or “M ” and following it with a screen name can create a direct message to that user if the relationship allows for it.
+
+#### **in_reply_to_status_id**: _Optional_
+    The ID of an existing status that the update is in reply to.
+
+    Note:: This parameter will be ignored unless the author of the tweet this parameter references is mentioned within the status text. Therefore, you must include @username, where username is the author of the referenced tweet, within the update.
+#### **lat**: _Optional_
+
+    The latitude of the location this tweet refers to. This parameter will be ignored unless it is inside the range -90.0 to +90.0 (North is positive) inclusive. It will also be ignored if there isn’t a corresponding long parameter.
+
+    Example Values: 37.7821120598956
+#### **long**: _Optional_
+    The longitude of the location this tweet refers to. The valid ranges for longitude is -180.0 to +180.0 (East is positive) inclusive. This parameter will be ignored if outside that range, if it is not a number, if geo_enabled is disabled, or if there not a corresponding lat parameter.
+
+    Example Values: -122.400612831116
 
 ### GET parameters
-* Mandatory: _**q**_
-* Optional: _**lang, locale, count, until**_
+#### **q:** _Required_
+        A UTF-8, URL-encoded search query of 500 characters maximum, including operators. Queries may additionally be limited by complexity.
 
+        Example Values: @noradio
+
+#### lang: _Optional_
+    Restricts tweets to the given language, given by an ISO 639-1 code. Language detection is best-effort.
+
+    Example Values: eu
+
+#### locale: _Optional_
+    Specify the language of the query you are sending (only ja is currently effective). This is intended for language-specific consumers and the default should work in the majority of cases.
+
+    Example Values: ja
+
+#### count: _Optional_
+    The number of tweets to return per page, up to a maximum of 100. Defaults to 15. This was formerly the “rpp” parameter in the old Search API.
+
+    Example Values: 100
+
+#### until: _Optional_
+    Returns tweets created before the given date. Date should be formatted as YYYY-MM-DD. Keep in mind that the search index has a 7-day limit. In other words, no tweets will be found for a date older than one week.
+
+    Example Values: 2015-07-19
 
 ## Tasks
 Here is a list with all tasks identified by this testing plan:
