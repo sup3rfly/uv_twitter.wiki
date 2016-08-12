@@ -2,8 +2,8 @@
 
 ## Test Objectives
 The objective of the test plan is to verify the functionality of the POST and GET endpoints of Twitter. The plan aims to validate the POST and GET endpoints and some of their mandatory and optional parameters.
-* Currently, the objective is to Run the test cases created for the POST and GET endpoints
-* Run regression tests (all tests that are automated)
+* Currently, the objective is to create test cases for the POST and GET endpoints
+* Run regression tests (all test cases that are automated)
 
 # Scope
 Testing scope has been limited to testing the GET and POST of Twitter endpoints with some of their required and optional parameters.
