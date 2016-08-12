@@ -26,7 +26,7 @@ Here is a list with all tasks identified by this testing plan:
 
 # Test Strategy
 There are several approaches to get a feel of what the POST and GET does
-* Write test cases based on the POST and GET specifications. See [[Scope]] for details.
+* Write test cases based on the POST and GET specifications. See [Scope](#Scope) for details.
 
  the Test cases can be validated using the [Twitter API Console Tool](https://dev.twitter.com/rest/tools/console).
 
