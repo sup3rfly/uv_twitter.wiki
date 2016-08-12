@@ -152,4 +152,4 @@ Below are the test cases that cover the GET endpoint which receives **q** as man
 For test automation, Python 2.7.x has been chose along with the following modules:
 * Test cases will be automated using [Python unittest] (https://docs.python.org/2.7/library/unittest.html)
 * To call the GET and POST endpoints the [tweepy](http://tweepy.readthedocs.io/en/v3.5.0/) module will be used
-* The automated tests will be run using [nose](https://nose.readthedocs.io/en/latest/)
+* The automated tests will be run using [nose](https://nose.readthedocs.io/en/latest/) in a [ubuntu](https://hub.docker.com/r/library/ubuntu/) based [docker](https://docs.docker.com/) container.
