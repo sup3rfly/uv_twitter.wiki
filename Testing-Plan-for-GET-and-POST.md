@@ -76,8 +76,8 @@ Functional testing will be used for testing the endpoints. See the [Test Cases S
     Example Values: 2015-07-19
 
 # Requirements
-## HW Requirements
-Any capable machine running a operating system with Python 2.7.x installed and an internet connection.
+## HW and SW Requirements
+Any capable machine running a operating system with Python 2.7.x installed and an internet connection. [Tweepy](http://tweepy.readthedocs.io/en/v3.5.0/) and [nose](https://nose.readthedocs.io/en/latest/) must also be installed.
 
 # Test Cases
 ## POST Test Cases
