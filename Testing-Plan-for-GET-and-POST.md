@@ -8,6 +8,23 @@ The objective of the test plan is to verify the functionality of the POST and GE
 # Scope
 Testing scope has been limited to testing the GET and POST of Twitter endpoints with some of their required and optional parameters. The test cases will cover all the required parameters and then combinations of them with the optional ones, to validate various queries/posts that can make use of the Twitter API.
 
+# Test Strategy
+There are several approaches to get a feel of what the POST and GET does
+
+* Write test cases based on the POST and GET specifications. See [Scope](#Scope) for details.
+* Identify and automate the relevant test cases
+* Run the test cases inside a [ubuntu](https://hub.docker.com/r/library/ubuntu/) based [docker](https://docs.docker.com) container and present the results in a comprehensible format
+* The POST and GET responses can be consulted using the [Twitter API Console Tool](https://dev.twitter.com/rest/tools/console) as reference for Test Case design.
+
+## Test approach
+Functional testing will be used for testing the endpoints. See the [Test Cases Section](Test Cases) to consult the POST and GET Test Cases
+
+### Functional Testing
+#### POST Endpoint
+POST statuses/update endpoint only requires **status** as mandatory parameter and  _in_reply_to_status_id, lat, long_ as optional parameters
+
+#### GET Endpoint
+GET search/tweets endpoint only requires **q** as mandatory parameter and _lang, locale, count, until_ as optional parameters
 
 ### POST parameters
 #### **status**: _Required_
@@ -62,24 +79,6 @@ Here is a list with all tasks identified by this testing plan:
 * Test automation of the test cases created
 * Review testing approaches with development peers
 * Create an environment where the tests will be run
-
-# Test Strategy
-There are several approaches to get a feel of what the POST and GET does
-
-* Write test cases based on the POST and GET specifications. See [Scope](#Scope) for details.
-* Identify and automate the relevant test cases
-* Run the test cases inside a [ubuntu](https://hub.docker.com/r/library/ubuntu/) based [docker](https://docs.docker.com) container and present the results in a comprehensible format
-* The POST and GET responses can be consulted using the [Twitter API Console Tool](https://dev.twitter.com/rest/tools/console) as reference for Test Case design.
-
-## Test approach
-Functional testing will be used for testing the endpoints. See the [Test Cases Section](Test Cases) to consult the POST and GET Test Cases
-
-### Functional Testing
-#### POST Endpoint
-POST statuses/update endpoint only requires **status** as mandatory parameter and  _in_reply_to_status_id, lat, long_ as optional parameters
-
-#### GET Endpoint
-GET search/tweets endpoint only requires **q** as mandatory parameter and _lang, locale, count, until_ as optional parameters
 
 # Requirements
 ## HW Requirements
