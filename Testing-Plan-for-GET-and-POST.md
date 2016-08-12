@@ -85,14 +85,27 @@ test lat and long parameters in post
  test if tweets can be retrieved by searching a string
 
 * **test_search_locale**
- Test if tweets can be retrieved in a specific language
+ test if tweets can be retrieved by querying in a specific language
 
 * **test_search_hashtag_lang_en**
+ test if a search can retrieve tweets in a specific language
 
 * **test_search_count**
+ test the number of tweets to return per page
+
+* ** test_search_count_100**
+ test if the number of tweets to return per page can work with 100 which is the maximum according to the API
+
+* ** test_search_count_over100**
+ test if the number of tweets to return per page don't work with 100 which is the maximum according to the API
+
+* ** test_search_count_0**
+ test if can return 0 tweets when searching
 
 * **test_search_until**
  test search until some date.
+
+
 
 # Testing tools
 For test automation, Python 2.7.x has been chose along with the following modules:
