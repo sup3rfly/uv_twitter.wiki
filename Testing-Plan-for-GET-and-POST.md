@@ -7,11 +7,11 @@ The objective of the test plan is to verify the functionality of the POST and GE
 
 # Scope
 Testing scope has been limited to testing the GET and POST of Twitter endpoints with some of their required and optional parameters.
-## POST parameters
+### POST parameters
 * Mandatory: _**status**_
 * Optional:  _**in_reply_to_status_id**, **lat**, **long**_
 
-## GET parameters
+### GET parameters
 * Mandatory: _**q**_
 * Optional: _**lang, locale, count, until**_
 
