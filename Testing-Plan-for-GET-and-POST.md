@@ -49,37 +49,50 @@ Any capable machine running a operating system with Python 2.7.x installed and a
 # Test Cases
 ## POST Test Cases
 POST endpoint receives **status** as a mandatory parameter so several tests need to be created to test this  functionality:
-* test_post
-Will test that a regular status can be posted.
 
-* test_post_over_140
-The **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can be posted with over 140 characters. An error should be returned in order that the test will pass.
+* **test_post**
+ will test that a regular status can be posted.
 
-* test_post_0
-The **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can be posted with over 140 characters. An error should be returned in order that the test will pass.
+* **test_post_over_140**
+ The **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can be posted with over 140 characters. An error should be returned in order that the test will pass.
 
-* test_post_special_characters
+* **test_post_0**
+ the **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can be posted with over 140 characters. An error should be returned in order that the test will pass.
+
+* **test_post_special_characters**
+
 TODO: Verify what types of characters Twitter can accept. Also create a new test with invalid special characters
 
-* test_post_invalid_characters
+* **test_post_invalid_characters**
+
 TODO: Verify what types of characters Twitter can accept. Also create a new test with invalid special characters
 
-* test_post_reply
-Test in_reply_to_status_id parameter. 
+* **test_post_reply**
+test in_reply_to_status_id parameter. 
 Note:: This parameter will be ignored unless the author of the tweet this parameter references is mentioned within the status text. Therefore, you must include @username, where username is the author of the referenced tweet, within the update.
 
-* test_post_reply_non_existent
-Test for a non existent in_reply_to_status_id. An error must be returned.
+* **test_post_reply_non_existent**
+test for a non existent in_reply_to_status_id. An error must be returned.
 
-* test_post_location
-Test lat and long parameters in post
+* **test_post_location**
+test lat and long parameters in post
 
-* test_post_reply_location
-Test in_reply_to_status_id and location parameters toghether. 
+* **test_post_reply_location**
+ test in_reply_to_status_id and location parameters toghether. 
 
 ## GET Test Cases
+* **test_search_hashtag**
+ test if tweets can be retrieved by searching a string
 
+* **test_search_locale**
+ Test if tweets can be retrieved in a specific language
 
+* **test_search_hashtag_lang_en**
+
+* **test_search_count**
+
+* **test_search_until**
+ test search until some date.
 
 # Testing tools
 For test automation, Python 2.7.x has been chose along with the following modules:
