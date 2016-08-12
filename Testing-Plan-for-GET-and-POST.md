@@ -28,7 +28,7 @@ Here is a list with all tasks identified by this testing plan:
 There are several approaches to get a feel of what the POST and GET does
 
 * Write test cases based on the POST and GET specifications. See [Scope](#Scope) for details.
-* Automate the relevant test cases
+* Identify and automate the relevant test cases
 * Run the test cases inside a [ubuntu](https://hub.docker.com/r/library/ubuntu/) based [docker](https://docs.docker.com) container and present the results in a comprehensible format
 * The POST and GET responses can be consulted using the [Twitter API Console Tool](https://dev.twitter.com/rest/tools/console) as reference for Test Case design.
 
@@ -48,7 +48,7 @@ Any capable machine running a operating system with Python 2.7.x installed and a
 
 # Test Cases
 ## POST Test Cases
-POST endpoint receives **status** as a mandatory parameter so several tests need to be created to test this  functionality:
+POST endpoint receives **status** as a mandatory parameter so several tests need to be created to test this  functionality together with the optional parameters:
 
 * **test_post**
  will test that a regular status can be posted.
@@ -81,6 +81,8 @@ test lat and long parameters in post
  test in_reply_to_status_id and location parameters toghether. 
 
 ## GET Test Cases
+Below are the test cases that cover the GET endpoint which receives **q** as mandatory parameter together with the optional parameters
+
 * **test_search_hashtag**
  test if tweets can be retrieved by searching a string
 
