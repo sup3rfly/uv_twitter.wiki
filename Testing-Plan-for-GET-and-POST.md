@@ -8,6 +8,14 @@ The objective of the test plan is to verify the functionality of the POST and GE
 # Scope
 Testing scope has been limited to testing the GET and POST of Twitter endpoints with some of their required and optional parameters. The test cases will cover all the required parameters and then combinations of them with the optional ones, to validate various queries/posts that can make use of the Twitter API.
 
+## Tasks
+Here is a list with all tasks identified by this testing plan:
+
+* Test Case creation for GET and POST endpoints
+* Test automation of the test cases created
+* Review testing approaches with development peers
+* Create an environment where the tests will be run
+
 # Test Strategy
 There are several approaches to get a feel of what the POST and GET does
 
@@ -20,13 +28,8 @@ There are several approaches to get a feel of what the POST and GET does
 Functional testing will be used for testing the endpoints. See the [Test Cases Section](Test Cases) to consult the POST and GET Test Cases
 
 ### Functional Testing
-#### POST Endpoint
-POST statuses/update endpoint only requires **status** as mandatory parameter and  _in_reply_to_status_id, lat, long_ as optional parameters
 
-#### GET Endpoint
-GET search/tweets endpoint only requires **q** as mandatory parameter and _lang, locale, count, until_ as optional parameters
-
-### POST parameters
+### POST endpoint
 #### **status**: _Required_
     The text of your status update, typically up to 140 characters. URL encode as necessary. t.co link wrapping may affect character counts.
 
@@ -46,7 +49,7 @@ GET search/tweets endpoint only requires **q** as mandatory parameter and _lang,
 
     Example Values: -122.400612831116
 
-### GET parameters
+### GET endpoint
 #### **q:** _Required_
         A UTF-8, URL-encoded search query of 500 characters maximum, including operators. Queries may additionally be limited by complexity.
 
@@ -71,14 +74,6 @@ GET search/tweets endpoint only requires **q** as mandatory parameter and _lang,
     Returns tweets created before the given date. Date should be formatted as YYYY-MM-DD. Keep in mind that the search index has a 7-day limit. In other words, no tweets will be found for a date older than one week.
 
     Example Values: 2015-07-19
-
-## Tasks
-Here is a list with all tasks identified by this testing plan:
-
-* Test Case creation for GET and POST endpoints
-* Test automation of the test cases created
-* Review testing approaches with development peers
-* Create an environment where the tests will be run
 
 # Requirements
 ## HW Requirements
