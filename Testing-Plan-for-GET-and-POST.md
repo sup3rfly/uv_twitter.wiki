@@ -31,7 +31,7 @@ There are several approaches to get a feel of what the POST and GET does. To do 
 * The POST and GET responses can be consulted using the [Twitter API Console Tool](https://dev.twitter.com/rest/tools/console) as reference for Test Case design
 
 ## Test approach
-Functional testing will be used for testing the endpoints. See the [Test Cases Section](# Test Cases) to consult the POST and GET Test Cases.
+Functional testing will be used for testing the endpoints. See the [Test Cases Section](#Test Cases) to consult the POST and GET Test Cases.
 
 ### Functional Testing
 
