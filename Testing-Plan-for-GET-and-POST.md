@@ -83,7 +83,9 @@ Functional testing will be used for testing the endpoints. See the [Test Cases S
 
 # Requirements
 ## HW and SW Requirements
-Any capable machine running a operating system with [Python 2.7.x](https://www.python.org/download/releases/2.7/) and [Docker](https://docs.docker.com/engine/installation/) installed with an active internet connection. [Tweepy](http://tweepy.readthedocs.io/en/v3.5.0/) Python plugin and [nose](https://nose.readthedocs.io/en/latest/) extensions must also be installed.
+_TODO: check whether nose needs to be installed or not on the host sytem._
+
+Any capable machine running a operating system with [Python 2.7.x](https://www.python.org/download/releases/2.7/) and [Docker](https://docs.docker.com/engine/installation/) installed with an active internet connection. [Tweepy](http://tweepy.readthedocs.io/en/v3.5.0/) Python plugin and [nose](https://nose.readthedocs.io/en/latest/) extension must also be installed.
 
 # Test Cases
 ## POST Test Cases
