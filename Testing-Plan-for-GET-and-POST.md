@@ -95,10 +95,10 @@ POST endpoint receives **status** as a mandatory parameter so several tests need
  will test that a regular status can be posted.
 
 * **test_post_over_140**
- The **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can be posted with over 140 characters. An error should be returned in order that the test will pass.
+ The **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can be posted with over 140 characters. An error should be returned in order for the test to pass.
 
 * **test_post_0**
- the **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can be posted with over 140 characters. An error should be returned in order that the test will pass.
+ the **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can be posted with over 140 characters. An error should be returned in order for the test to pass.
 
 * **test_post_special_characters**
 
