@@ -7,7 +7,7 @@ The following document represents the Testing Plan for the POST and GET endpoint
 
 
 ## Test Objectives
-The objective of the test plan is to verify the functionality of the POST and GET endpoints of Twitter and some of their mandatory and optional parameters.
+The objective of the test plan is to go through and verify the functionality of the POST and GET endpoints of Twitter with some of their mandatory and optional parameters.
 * Currently, the objective is to create test cases for the POST and GET endpoints
 * Run regression tests (all test cases that are automated)
 
@@ -23,19 +23,19 @@ Here is a list with all tasks identified by this testing plan:
 * Create an environment where the tests will be run
 
 # Test Strategy
-There are several approaches to get a feel of what the POST and GET does
+There are several approaches to get a feel of what the POST and GET does. To do that we can:
 
 * Write test cases based on the POST and GET specifications. See [Scope](#Scope) for details.
 * Identify and automate the relevant test cases
 * Run the test cases inside a [ubuntu](https://hub.docker.com/r/library/ubuntu/) based [docker](https://docs.docker.com) container and present the results in a comprehensible format
-* The POST and GET responses can be consulted using the [Twitter API Console Tool](https://dev.twitter.com/rest/tools/console) as reference for Test Case design.
+* The POST and GET responses can be consulted using the [Twitter API Console Tool](https://dev.twitter.com/rest/tools/console) as reference for Test Case design
 
 ## Test approach
-Functional testing will be used for testing the endpoints. See the [Test Cases Section](Test Cases) to consult the POST and GET Test Cases
+Functional testing will be used for testing the endpoints. See the [Test Cases Section](Test Cases) to consult the POST and GET Test Cases.
 
 ### Functional Testing
 
-### POST endpoint
+### POST endpoint characteristics
 #### **status**: _Required_
     The text of your status update, typically up to 140 characters. URL encode as necessary. t.co link wrapping may affect character counts.
 
@@ -55,7 +55,7 @@ Functional testing will be used for testing the endpoints. See the [Test Cases S
 
     Example Values: -122.400612831116
 
-### GET endpoint
+### GET endpoint characteristics
 #### **q:** _Required_
         A UTF-8, URL-encoded search query of 500 characters maximum, including operators. Queries may additionally be limited by complexity.
 
@@ -83,7 +83,7 @@ Functional testing will be used for testing the endpoints. See the [Test Cases S
 
 # Requirements
 ## HW and SW Requirements
-Any capable machine running a operating system with Python 2.7.x installed and an internet connection. [Tweepy](http://tweepy.readthedocs.io/en/v3.5.0/) and [nose](https://nose.readthedocs.io/en/latest/) must also be installed.
+Any capable machine running a operating system with [Python 2.7.x](https://www.python.org/download/releases/2.7/) and [Docker](https://docs.docker.com/engine/installation/) installed with an active internet connection. [Tweepy](http://tweepy.readthedocs.io/en/v3.5.0/) Python plugin and [nose](https://nose.readthedocs.io/en/latest/) extensions must also be installed.
 
 # Test Cases
 ## POST Test Cases
