@@ -95,10 +95,10 @@ POST endpoint receives **status** as a mandatory parameter so several tests need
  will test that a regular status can be posted.
 
 * **test_post_over_140**
- The **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can be posted with over 140 characters. An error should be returned in order for the test to pass.
+ The **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can not be posted with over 140 characters. An error should be returned in order for the test to pass.
 
 * **test_post_0**
- the **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can be posted with over 140 characters. An error should be returned in order for the test to pass.
+ the **status** parameter is limited to over 0 and under or 140 characters max. This test will verify if a status can not be posted with 0 characters. An error should be returned in order for the test to pass.
 
 * **test_post_special_characters**
 
@@ -116,7 +116,7 @@ Note:: This parameter will be ignored unless the author of the tweet this parame
 test for a non existent in_reply_to_status_id. An error must be returned.
 
 * **test_post_location**
-test lat and long parameters in post
+test if lat and long parameters can be passed in post
 
 * **test_post_reply_location**
  test in_reply_to_status_id and location parameters toghether. 
